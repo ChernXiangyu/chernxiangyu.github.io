@@ -23,6 +23,7 @@ a:hover { text-decoration: underline; }
   background: #222;
 }
 .site-title {
+  font-family: "Source Serif 4", "Georgia", "Times New Roman", serif;
   font-weight: 700;
   font-size: 1.1rem;
   color: #fff;
@@ -66,16 +67,19 @@ main {
   padding-top: 2.5rem;
 }
 .hero-info h1 {
-  font-size: 1.6rem;
+  font-family: "Source Serif 4", "Georgia", "Times New Roman", "Songti SC", "STSong", "Noto Serif SC", "SimSun", "NSimSun", serif;
+  font-size: 1.75rem;
   margin: 0 0 0.6rem 0;
   font-weight: 700;
+  letter-spacing: 0.01em;
   line-height: 1.3;
 }
 .cn-name {
-  font-weight: 400;
-  font-size: 1.3rem;
-  color: #555;
-  font-family: "Songti SC", "SimSun", "Noto Serif CJK SC", serif;
+  font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", "NSimSun", "Noto Serif CJK SC", serif;
+  font-weight: 600;
+  font-size: 1.45rem;
+  color: #333;
+  margin-left: 0.25rem;
 }
 .hero-info p {
   margin: 0;
